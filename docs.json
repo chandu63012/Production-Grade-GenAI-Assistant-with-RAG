@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset their password from Settings > Security. If the user is locked out of their account, they can use the 'Forgot Password' link on the login page, which will send a secure link to their registered email address. This link expires in 15 minutes."
+  },
+  {
+    "title": "VPN Connection Issues",
+    "content": "If you are experiencing VPN connection issues, first check your internet connection. Then, ensure the OpenVPN client is running and you have entered the correct MFA code. If the connection drops frequently, try switching the server location in the VPN client to a geographically closer node."
+  },
+  {
+    "title": "Requesting Software Installation",
+    "content": "To request new software installation on a company laptop, employees must submit a ticket through the IT Service Desk portal under the 'Software Request' category. Include the software name, version, business justification, and manager approval. Unapproved third-party software installations are strictly prohibited."
+  },
+  {
+    "title": "Network Drive Mapping",
+    "content": "Company shared network drives (Z: drive) are automatically mapped upon login when connected to the office network or VPN. If your Z: drive is missing, you can manually map it by opening File Explorer, selecting 'Map network drive', choosing Z:, and entering the path '\\\\fs01.corp.local\\shared'. Check 'Reconnect at sign-in'."
+  },
+  {
+    "title": "Email Configuration on Mobile",
+    "content": "To configure work email on your mobile device, please install the Microsoft Outlook app from the App Store or Google Play. Open the app, select 'Add Account', enter your company email address, and authenticate using your Microsoft 365 credentials and the required Multi-Factor Authentication (MFA) approval."
+  },
+  {
+    "title": "Clearing Browser Cache",
+    "content": "If a web application is not loading correctly or displaying old data, clearing your browser cache often resolves the issue. In Google Chrome, press Ctrl+Shift+Delete, select 'Cached images and files' and 'Cookies and other site data', choose 'All time' as the time range, and click 'Clear data'."
+  },
+  {
+    "title": "Printer Setup",
+    "content": "Office printers can be added by navigating to Settings > Devices > Printers & scanners > Add a printer or scanner. Select your floor's printer (e.g., 'PRN-FL3-Color') and click 'Add device'. You will need to swipe your employee badge at the printer to release your print jobs securely."
+  }
+]
